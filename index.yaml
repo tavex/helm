@@ -3,6 +3,28 @@ entries:
   ara:
   - apiVersion: v2
     appVersion: 1.0.0
+    created: "2026-12-03T13:02:08.307068227Z"
+    description: ARA Records Ansible and makes it easier to understand and troubleshoot.
+    digest: 504242ac776144244a5f01cb700249af6c9a0da49943cbaca8882a98c1b91979
+    home: https://ara.recordsansible.org/
+    icon: https://github.com/ansible-community/ara/raw/master/doc/source/_static/ara-with-icon.png
+    keywords:
+    - awx
+    - ansible
+    - ara
+    maintainers:
+    - email: nold@gnu.one
+      name: Gerrit Pannek
+    name: ara
+    sources:
+    - https://github.com/ansible-community/ara
+    - https://github.com/lib42/charts
+    - https://github.com/tavexit/helm
+    urls:
+    - https://github.com/tavex/helm/releases/download/ara-0.1.14/ara-0.1.14.tgz
+    version: 0.1.14
+  - apiVersion: v2
+    appVersion: 1.0.0
     created: "2025-08-06T07:51:56.233644445Z"
     description: ARA Records Ansible and makes it easier to understand and troubleshoot.
     digest: 05c116142d5fc1fbbdf5b3066ed102b09278536121845e2a5ead0004f413dd54
@@ -1703,4 +1725,4 @@ entries:
     urls:
     - https://github.com/tavexit/helm/releases/download/weblate-0.0.1/weblate-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-03T12:38:12.201100519Z"
+generated: "2026-12-03T13:02:08.307172983Z"
