@@ -44,7 +44,3 @@ replicas: 1
 persistentVolumes:
   enabled: false
   storageClassName: ""
-
-externalsecret:
-  name: ara-secret
-  key: tools/ara
