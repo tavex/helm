@@ -367,6 +367,21 @@ entries:
     version: 0.0.1
   eso-clustersecretstore:
   - apiVersion: v2
+    appVersion: 0.1.3
+    created: "2026-12-03T12:38:12.200954622Z"
+    dependencies:
+    - alias: external-secrets-operator
+      name: external-secrets
+      repository: https://charts.external-secrets.io
+      version: 0.9.9
+    description: Helm chart for eso ClusterSecretStore
+    digest: 70cd268e2598f33a2ea039d7032c7e410665d12704b3fde1a73b958fcfd12af5
+    name: eso-clustersecretstore
+    type: application
+    urls:
+    - https://github.com/tavex/helm/releases/download/eso-clustersecretstore-0.1.3/eso-clustersecretstore-0.1.3.tgz
+    version: 0.1.3
+  - apiVersion: v2
     appVersion: 0.1.2
     created: "2023-11-27T10:57:42.750973676Z"
     dependencies:
@@ -1688,4 +1703,4 @@ entries:
     urls:
     - https://github.com/tavexit/helm/releases/download/weblate-0.0.1/weblate-0.0.1.tgz
     version: 0.0.1
-generated: "2025-08-06T07:51:56.233823419Z"
+generated: "2026-12-03T12:38:12.201100519Z"
